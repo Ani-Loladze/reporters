@@ -1,0 +1,30 @@
+# =========================
+# Node modules
+# =========================
+node_modules/
+
+# =========================
+# WDIO Reports
+# =========================
+wdio/allure-results/
+wdio/allure-report/
+
+# =========================
+# Playwright Reports
+# =========================
+playwright/playwright-report/
+playwright/test-results/
+
+# =========================
+# Cypress Reports
+# =========================
+cypress/cypress/reports/
+cypress/mochawesome-report/
+cypress/mochawesome.json
+
+# =========================
+# Logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
